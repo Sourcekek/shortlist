@@ -1,22 +1,43 @@
-# Shortlist for Mac
+# Shortlist for Mac and Windows
 
 Shortlist is a local workspace for tracking job opportunities, documenting evidence from your work, and reviewing application packets. This repository hosts the public download page and release assets.
 
-[Download Shortlist for Mac](https://github.com/Sourcekek/shortlist/releases/latest/download/Shortlist.dmg) · [Release notes](https://github.com/Sourcekek/shortlist/releases) · [Update feed](https://github.com/Sourcekek/shortlist/releases/latest/download/update.json)
+[Mac download](https://github.com/Sourcekek/shortlist/releases/latest/download/Shortlist.dmg) · [Windows x64 download](https://github.com/Sourcekek/shortlist/releases/latest/download/Shortlist-Windows-x64.zip) · [Release notes](https://github.com/Sourcekek/shortlist/releases)
+
+## Install
+
+- **Mac.** On Apple Silicon with macOS 13 or later, open the disk image and drag Shortlist into Applications.
+- **Windows.** Extract the entire ZIP to a permanent folder. Open `Shortlist.exe` and keep the extracted files together. Use 64-bit Windows with .NET Framework 4.8 or later and Microsoft Edge WebView2 Runtime. Microsoft offers the [Evergreen runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/). The Windows launcher is unsigned. Windows or a managed device may show an unknown-publisher notice or restrict launch.
 
 ## First run
 
-1. On an Apple Silicon Mac running macOS 13 or later, open the disk image. Drag Shortlist into Applications and launch it.
-2. On the Opportunity desk, open Forma Studio and choose **Application packet**. Preview the reviewed fictional example or export a copy.
-3. Switch to **Private workspace** for your own search. Set your preferences, add a confirmed accomplishment in the Evidence library, and paste a complete job posting.
-4. Prepare the application packet and approve the exact documents for export. Submit the files through the employer’s channel, then record the outcome and next action.
+1. On the Opportunity desk, open Forma Studio and choose **Application packet**. Preview the reviewed fictional example or export a copy.
+2. Switch to **Private workspace** for your own search. Set your preferences, add a confirmed accomplishment in the Evidence library, and paste a complete job posting.
+3. Prepare the application packet and approve the exact documents for export. Submit the files through the employer’s channel, then record the outcome and next action.
+
+## Features in this release
+
+| Area | What you can do |
+| --- | --- |
+| Opportunities | Paste a posting or import an individual public Greenhouse job URL. Save employer, requisition, source, location, work mode and salary range. Matching requisitions or recognized source URLs resolve to the saved role. |
+| Search and triage | Search your saved opportunities. Filter by stage or priority and sort by last update, company or next due date. Set fresh and expanded posting windows (24 and 48 hours by default), compare disclosed pay to your floor and target, and flag work-mode differences and excluded sources. An unknown publication date stays unverified. |
+| Evidence and drafting | Store confirmed accomplishments with source notes. Scope an entry to one role or reuse it, revise it or retire it. The draft suggests up to five eligible entries using words in the title and posting. Choose or tailor them, edit a headline and summary, and add a cover note or screening answers. |
+| Review and export | Preview the PDF, record critique, revise and approve a specific version. Export the approved PDF, plain-text résumé, optional supporting materials and a file-hash manifest. Earlier packet versions remain available. |
+| Agent handoff | Export a JSON brief for a single role. Import a returned draft or critique from your chosen agent. The app validates the role, version context and evidence references. |
+| Follow-up | Set priorities, holds, next actions and due dates. Track application reports, sent emails, receipts, interviews, offer decisions, start dates and closure in a role’s activity history. |
+| Interview preparation | Set a cap on intensive preparation, reserve slots, and print a role-specific study sheet with questions, evidence, rehearsal prompts and a debrief. |
+| Workspaces | Try the fictional demo or switch to an empty private workspace. Set profile and contact preferences, create separate workspace folders, and back up or restore a private workspace. |
+
+Automated job-board discovery, saved or scheduled board searches, résumé-to-job ranking and PDF/DOCX résumé imports are unavailable in this release. The Windows PDF renderer uses the bundled fonts. Some scripts, including Chinese and Arabic, require the Mac renderer. You submit the approved application through the employer’s own channel.
 
 ## Data and sharing
 
-Shortlist keeps its demo and private workspace in separate local databases. The default folder on a Mac is `~/Library/Application Support/Shortlist`. Use Preferences to export a workspace backup. Backups, role briefs and exported packets can contain information you entered.
+Shortlist keeps its demo and private workspace in separate local databases. The defaults are `~/Library/Application Support/Shortlist` on Mac and `%LOCALAPPDATA%\Shortlist` on Windows. Use Preferences to export a workspace backup. Backups, role briefs and exported packets can contain information you entered.
 
 An optional Greenhouse import fetches a public job posting. Update checks request the release manifest from GitHub. You decide when to share a role brief with an agent or your application files with an employer.
 
 ## Updates
 
-Use **Check for Updates…** in Shortlist to check the latest build, or use the [latest release page](https://github.com/Sourcekek/shortlist/releases/latest). To update, quit Shortlist and replace the app in Applications. Your saved workspace stays on your Mac.
+Use **Check for Updates** in the app or visit the [latest release](https://github.com/Sourcekek/shortlist/releases/latest). On Mac, automatic checks are optional. On Windows, use the Help menu. Quit Shortlist before replacing the Mac application or extracting the updated Windows app into a fresh folder. Your data stays in the workspace directory.
+
+[Mac update feed](https://github.com/Sourcekek/shortlist/releases/latest/download/update.json) · [Windows update feed](https://github.com/Sourcekek/shortlist/releases/latest/download/update-windows.json)

@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#193b33">
   <meta name="color-scheme" content="light">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Shortlist is a private job-search workspace for Mac. Track opportunities, prepare evidence-backed applications, and keep your next steps close.">
-  <title>Shortlist for Mac</title>
+  <meta name="description" content="Shortlist is a private job-search workspace for Mac and Windows. Track opportunities, prepare evidence-backed applications, and keep your next steps close.">
+  <title>Shortlist for Mac and Windows</title>
   <link rel="icon" type="image/svg+xml" href="mark.svg">
   <style>
     :root { --ink:#182e27; --pine:#193b33; --cream:#faf9f2; --muted:#51665d; --rule:#d5dbcf; --peach:#f7b17c; --width:1240px; }
@@ -36,6 +36,11 @@
     h1 { max-width:10.4em; font-size:clamp(3.35rem,5.3vw,5.6rem); line-height:1.02; letter-spacing:-.062em; text-wrap:balance; }
     .lede { max-width:29em; margin:1.3rem 0 1.7rem; font-size:clamp(1.05rem,1.5vw,1.23rem); color:#e0e7dc; }
     .download { display:inline-flex; align-items:center; padding:.85rem 1.4rem; background:var(--peach); color:#20382c; border-radius:.45rem; font-weight:700; text-decoration:none; box-shadow:0 1px 0 #0f251b; }
+    .platforms { display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start; }
+    .platforms > div { min-width:0; }
+    .platforms .system { margin-top:.4rem; font-size:.875rem; }
+    .download.windows { background:#e3eddd; }
+    .download.windows:hover { background:#f1f6ec; }
     .download:hover { background:#ffc794; }
     .system { margin-top:.72rem; color:#ccdacd; font-size:.9rem; }
     .portrait { margin:0; }
@@ -83,10 +88,12 @@
     <section class="dark intro" aria-labelledby="title">
       <div class="wrap hero">
         <div>
-          <h1 id="title">Your job search, on your Mac.</h1>
-          <p class="lede">Keep openings, evidence from your work, and reviewed application packets together. Pick up each opportunity at its next step.</p>
-          <a class="download" href="https://github.com/Sourcekek/shortlist/releases/latest/download/Shortlist.dmg">Download Shortlist for Mac</a>
-          <p class="system">Apple Silicon · macOS 13 or later</p>
+          <h1 id="title">From posting to application.</h1>
+          <p class="lede">Bring a posting, choose the experience that fits, and review the exact files you’ll send. Keep each opportunity and its next step in one place.</p>
+          <div class="platforms">
+            <div><a class="download" href="https://github.com/Sourcekek/shortlist/releases/latest/download/Shortlist.dmg">Download for Mac</a><p class="system">Apple Silicon · macOS 13+</p></div>
+            <div><a class="download windows" href="https://github.com/Sourcekek/shortlist/releases/latest/download/Shortlist-Windows-x64.zip">Download for Windows</a><p class="system">Windows x64 · WebView2</p></div>
+          </div>
         </div>
         <figure class="portrait">
           <div class="mat"><img src="opportunity-desk.png" width="1900" height="1010" alt="Opportunity desk showing fictional openings, their pay ranges, stages and upcoming actions."></div>
@@ -97,7 +104,7 @@
     <section class="wrap guide" id="install" aria-labelledby="install-heading">
       <div><h2 id="install-heading">Get started.</h2><p>A completed demo packet lets you see what you can export before you add your own information.</p></div>
       <ol class="steps">
-        <li><h3>Install the app</h3><p>Open the disk image, drag Shortlist into Applications, then launch it on your Mac.</p></li>
+        <li><h3>Install the app</h3><p>On Mac, open the disk image and drag Shortlist to Applications. On Windows, extract the entire ZIP into a permanent folder and open <strong>Shortlist.exe</strong>. Keep the other files beside it.</p></li>
         <li><h3>Explore the example</h3><p>On the Opportunity desk, open Forma Studio and choose <strong>Application packet</strong>. Preview the reviewed résumé or export the example files.</p></li>
         <li><h3>Start your own workspace</h3><p>Switch to <strong>Private workspace</strong>. Add a confirmed accomplishment and a job posting, then open the packet to draft and review your application.</p></li>
       </ol>
@@ -106,13 +113,15 @@
       <div class="wrap guide">
         <div><h2 id="privacy-heading">Data and updates.</h2></div>
         <div class="answers">
-          <details open><summary>Where is my job search stored?</summary><p>Your private workspace and the demo live in separate local databases. By default they are in your Library under <strong>Application Support → Shortlist</strong>. You can export a backup in Preferences.</p></details>
-          <details><summary>What leaves my Mac?</summary><p>An optional Greenhouse import fetches the public posting you choose. Update checks request a release manifest from GitHub. You decide whether to share a role brief with an agent and when to send reviewed files to an employer.</p></details>
-          <details><summary>How do I update?</summary><p>Use <strong>Check for Updates…</strong> in Shortlist, or visit the <a href="https://github.com/Sourcekek/shortlist/releases/latest">latest release</a>. Quit Shortlist and replace the app in Applications. Your workspace stays in its data folder.</p></details>
+          <details open><summary>Where is my job search stored?</summary><p>Your private workspace and the demo live in separate local databases. On Mac the default is <strong>Library → Application Support → Shortlist</strong>. Windows uses <strong>%LOCALAPPDATA%&#92;Shortlist</strong>. You can export a backup in Preferences.</p></details>
+          <details><summary>What leaves my computer?</summary><p>An optional Greenhouse import fetches the public posting you choose. Update checks request a release manifest from GitHub. You decide whether to share a role brief with an agent and when to send reviewed files to an employer.</p></details>
+          <details><summary>Can I discover jobs using an existing résumé?</summary><p>Shortlist works with postings you bring. Paste the text or import one public Greenhouse job URL. It checks posting age and work preferences, then suggests accomplishments from your evidence library. Automated board searches and PDF or Word résumé imports are unavailable in this version.</p></details>
+          <details><summary>What does the Windows app need?</summary><p>Use 64-bit Windows with .NET Framework 4.8 or later and <a href="https://developer.microsoft.com/en-us/microsoft-edge/webview2/">Microsoft Edge WebView2 Runtime</a>. The Windows launcher is unsigned, so Windows may show an unknown-publisher notice or your organization may restrict it.</p></details>
+          <details><summary>How do I update?</summary><p>Use <strong>Check for Updates…</strong> in Shortlist, or visit the <a href="https://github.com/Sourcekek/shortlist/releases/latest">latest release</a>. Quit Shortlist and replace the Mac app or extract the new Windows ZIP into a fresh folder. Your workspace stays in its data folder.</p></details>
         </div>
       </div>
     </section>
   </main>
-  <footer><div class="wrap"><span>Shortlist for Mac</span><a class="textlink" href="https://github.com/Sourcekek/shortlist/releases/latest/download/update.json">Update feed</a></div></footer>
+  <footer><div class="wrap"><span>Shortlist</span><nav aria-label="Update feeds"><a class="textlink" href="https://github.com/Sourcekek/shortlist/releases/latest/download/update.json">Mac feed</a><a class="textlink" href="https://github.com/Sourcekek/shortlist/releases/latest/download/update-windows.json">Windows feed</a></nav></div></footer>
 </body>
 </html>
